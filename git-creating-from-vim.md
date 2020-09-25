@@ -321,3 +321,154 @@ Total 3 (delta 0), reused 0 (delta 0)
 To https://github.com/sashank12-hub/edyoda.git
  * [new branch]      master -> master
 Branch master set up to track remote branch master from origin.
+
+=================================================================================
+ACER@SRINIVAS MINGW64 ~
+$ cd edyoda
+bash: cd: edyoda: No such file or directory
+
+ACER@SRINIVAS MINGW64 ~
+$ cd edyoda/
+bash: cd: edyoda/: No such file or directory
+
+ACER@SRINIVAS MINGW64 ~
+$ cd/root/
+bash: cd/root/: No such file or directory
+
+ACER@SRINIVAS MINGW64 ~
+$ cd /root
+bash: cd: /root: No such file or directory
+
+ACER@SRINIVAS MINGW64 ~
+$ cd /root/
+bash: cd: /root/: No such file or directory
+
+ACER@SRINIVAS MINGW64 ~
+$ git status
+fatal: not a git repository (or any of the parent directories): .git
+
+ACER@SRINIVAS MINGW64 ~
+$ pwd
+/c/Users/ACER
+
+ACER@SRINIVAS MINGW64 ~
+$ /EdYoda-HTML-CSS-Modules
+bash: /EdYoda-HTML-CSS-Modules: No such file or directory
+
+ACER@SRINIVAS MINGW64 ~
+$ git clone ^C
+
+ACER@SRINIVAS MINGW64 ~
+$ git clone /EdYoda-HTML-CSS-Modules
+Cloning into 'EdYoda-HTML-CSS-Modules'...
+fatal: 'C:/Program Files/Git/EdYoda-HTML-CSS-Modules' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+ACER@SRINIVAS MINGW64 ~
+$ git clone EdYoda-HTML-CSS-Modules
+fatal: repository 'EdYoda-HTML-CSS-Modules' does not exist
+
+ACER@SRINIVAS MINGW64 ~
+$ git clone https://github.com/sashank12-hub
+Cloning into 'sashank12-hub'...
+remote: Not Found
+fatal: repository 'https://github.com/sashank12-hub/' not found
+
+ACER@SRINIVAS MINGW64 ~
+$ git clone https://github.com/sashank12-hub/edyoda
+Cloning into 'edyoda'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 227 bytes | 1024 bytes/s, done.
+
+ACER@SRINIVAS MINGW64 ~
+$ cd edyoda/
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git add requirement.txt
+fatal: pathspec 'requirement.txt' did not match any files
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ ls
+hello.py  hello2.py
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+nothing to commit, working tree clean
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ vim requirement.txt
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git add requirement.txt
+warning: LF will be replaced by CRLF in requirement.txt.
+The file will have its original line endings in your working directory
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   requirement.txt
+
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git commit -m "adding requirement.txt file"
+[master 6eb8740] adding requirement.txt file
+ 1 file changed, 4 insertions(+)
+ create mode 100644 requirement.txt
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git push
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 324 bytes | 162.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/sashank12-hub/edyoda
+   7a799bb..6eb8740  master -> master
+
+ history
+    1  vim
+    2  ls
+    3  cd edyoda
+    4  cd edyoda/
+    5  cd/root/
+    6  cd /root
+    7  cd /root/
+    8  git status
+    9  pwd
+   10  /EdYoda-HTML-CSS-Modules
+   11  git clone /EdYoda-HTML-CSS-Modules
+   12  git clone EdYoda-HTML-CSS-Modules
+   13  git clone https://github.com/sashank12-hub
+   14  git clone https://github.com/sashank12-hub/edyoda
+   15  cd edyoda/
+   16  git add requirement.txt
+   17  ls
+   18  git status
+   19  vim requirement.txt
+   20  git add requirement.txt
+   21  git status
+   22  git commit -m "adding requirement.txt file"
+   23  git push
+   24  history
+
+ACER@SRINIVAS MINGW64 ~/edyoda (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+nothing to commit, working tree clean
+
